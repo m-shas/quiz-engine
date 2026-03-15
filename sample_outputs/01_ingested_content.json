@@ -1,0 +1,448 @@
+[
+  {
+    "source": {
+      "id": "SRC_001",
+      "filename": "peblo_grade1_math_numbers.pdf",
+      "grade": 1,
+      "subject": "Mathematics",
+      "topic": "Numbers, Counting and Shapes",
+      "page_count": 2
+    },
+    "chunks": [
+      {
+        "id": "SRC_001_CH_01",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "Peblo Sample Content Grade 1 Mathematics\nTopic: Numbers, Counting and Shapes\nNumbers are used to count objects. We count 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 and beyond. After 19\ncomes",
+        "page_num": 1,
+        "sequence": 1
+      },
+      {
+        "id": "SRC_001_CH_02",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "0. We can compare numbers: 15 is greater than",
+        "page_num": 1,
+        "sequence": 2
+      },
+      {
+        "id": "SRC_001_CH_03",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "2. The smallest of 4, 6, 7, 9 is",
+        "page_num": 1,
+        "sequence": 3
+      },
+      {
+        "id": "SRC_001_CH_04",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "4.\nAddition means putting numbers together. When we add 7 + 2 we get",
+        "page_num": 1,
+        "sequence": 4
+      },
+      {
+        "id": "SRC_001_CH_05",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "9. When we add 5 + 5\nwe get",
+        "page_num": 1,
+        "sequence": 5
+      },
+      {
+        "id": "SRC_001_CH_06",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "0. When we add 10 - 4 we get",
+        "page_num": 1,
+        "sequence": 6
+      },
+      {
+        "id": "SRC_001_CH_07",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "6.\nShapes: A triangle has three sides and three corners. A square has four equal sides and four\ncorners. A rectangle has four sides and four corners opposite sides are equal. A circle is a\nround shape with no corners.\nCounting: We count objects one by one. Numbers help us tell how many there are. Counting\nin order from smallest to largest helps us understand the number line.",
+        "page_num": 1,
+        "sequence": 7
+      },
+      {
+        "id": "SRC_001_CH_08",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "1. (MCQ) How many sides does a triangle have?\nA. 2\nB. 3\nC. 4\nD. 5\nAnswer: B. 3",
+        "page_num": 1,
+        "sequence": 8
+      },
+      {
+        "id": "SRC_001_CH_09",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "2. (MCQ) Which number comes after 19?\nA. 18\nB. 20\nC. 21\nD. 17\nAnswer: B. 20",
+        "page_num": 1,
+        "sequence": 9
+      },
+      {
+        "id": "SRC_001_CH_10",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "3. (Fill) Fill in the blank: 7 + 2 = ____.\nAnswer: 9",
+        "page_num": 1,
+        "sequence": 10
+      },
+      {
+        "id": "SRC_001_CH_11",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "4. (True/False) A square has four equal sides.\nAnswer: True",
+        "page_num": 1,
+        "sequence": 11
+      },
+      {
+        "id": "SRC_001_CH_12",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "5. (MCQ) Which shape is round?\nA. Square\nB. Triangle\nC. Circle\nD. Rectangle\nAnswer: C. Circle",
+        "page_num": 2,
+        "sequence": 12
+      },
+      {
+        "id": "SRC_001_CH_13",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "6. (Fill) Fill in the blank: 10 - 4 = ____.\nAnswer: 6",
+        "page_num": 2,
+        "sequence": 13
+      },
+      {
+        "id": "SRC_001_CH_14",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "7. (True/False) The number 15 is greater than",
+        "page_num": 2,
+        "sequence": 14
+      },
+      {
+        "id": "SRC_001_CH_15",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "8. (MCQ) Which number is the smallest?\nA. 9\nB. 4\nC. 7\nD. 6\nAnswer: B. 4",
+        "page_num": 2,
+        "sequence": 15
+      },
+      {
+        "id": "SRC_001_CH_16",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "9. (Fill) Fill in the blank: 5 + 5 = ____.\nAnswer: 10",
+        "page_num": 2,
+        "sequence": 16
+      },
+      {
+        "id": "SRC_001_CH_17",
+        "source_id": "SRC_001",
+        "grade": 1,
+        "subject": "Mathematics",
+        "topic": "Numbers, Counting and Shapes",
+        "text": "0. (MCQ) How many corners does a rectangle have?\nA. 2\nB. 3\nC. 4\nD. 5\nAnswer: C. 4",
+        "page_num": 2,
+        "sequence": 17
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "SRC_002",
+      "filename": "peblo_grade3_science_plants_animals.pdf",
+      "grade": 3,
+      "subject": "Science",
+      "topic": "Plants and Animals",
+      "page_count": 2
+    },
+    "chunks": [
+      {
+        "id": "SRC_002_CH_01",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "Peblo Sample Content Grade 3 Science\nTopic: Plants and Animals\nPlants are living organisms that make their own food through a process called photosynthesis.\nPhotosynthesis takes place mainly in the leaves. Leaves contain a green substance called\nchlorophyll that captures sunlight.\nParts of a plant: A plant has several main parts roots, stem, leaves, and flowers. The roots\nabsorb water and minerals from the soil. The stem carries water and nutrients from the roots\nto the rest of the plant. Leaves make food for the plant. Flowers are used for reproduction.\nDuring photosynthesis, plants release oxygen gas.\nAnimals can be classified by what they eat. Herbivores are animals that eat only plants.\nExamples include cows, goats, and deer. Carnivores are animals that eat only meat.\nExamples include lions and tigers. Omnivores eat both plants and animals.\nBirds are animals that can lay eggs. Many animals reproduce by laying eggs, including fish,\nreptiles, and birds. Fish are animals that live in water.\nUnlike plants, animals cannot make their own food. They must eat other organisms to get\nenergy.",
+        "page_num": 1,
+        "sequence": 1
+      },
+      {
+        "id": "SRC_002_CH_02",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "1. (MCQ) Which part of a plant makes food?\nA. Root\nB. Leaf\nC. Stem\nD. Flower\nAnswer: B. Leaf",
+        "page_num": 1,
+        "sequence": 2
+      },
+      {
+        "id": "SRC_002_CH_03",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "2. (True/False) Plants need sunlight to grow.\nAnswer: True",
+        "page_num": 1,
+        "sequence": 3
+      },
+      {
+        "id": "SRC_002_CH_04",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "3. (Fill) Fill in the blank: Animals that eat only plants are called ____.\nAnswer: Herbivores",
+        "page_num": 1,
+        "sequence": 4
+      },
+      {
+        "id": "SRC_002_CH_05",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "4. (MCQ) Which animal is a carnivore?\nA. Cow",
+        "page_num": 1,
+        "sequence": 5
+      },
+      {
+        "id": "SRC_002_CH_06",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "B. Lion\nC. Goat\nD. Deer\nAnswer: B. Lion",
+        "page_num": 2,
+        "sequence": 6
+      },
+      {
+        "id": "SRC_002_CH_07",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "5. (Fill) Fill in the blank: The part of the plant that absorbs water from soil is the ____.\nAnswer: Root",
+        "page_num": 2,
+        "sequence": 7
+      },
+      {
+        "id": "SRC_002_CH_08",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "6. (True/False) Birds are animals that can lay eggs.\nAnswer: True",
+        "page_num": 2,
+        "sequence": 8
+      },
+      {
+        "id": "SRC_002_CH_09",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "7. (MCQ) Which of these is not a plant part?\nA. Leaf\nB. Root\nC. Stem\nD. Wing\nAnswer: D. Wing",
+        "page_num": 2,
+        "sequence": 9
+      },
+      {
+        "id": "SRC_002_CH_10",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "8. (Fill) Fill in the blank: Plants release ____ gas during photosynthesis.\nAnswer: Oxygen",
+        "page_num": 2,
+        "sequence": 10
+      },
+      {
+        "id": "SRC_002_CH_11",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "9. (True/False) All animals can make their own food.\nAnswer: False",
+        "page_num": 2,
+        "sequence": 11
+      },
+      {
+        "id": "SRC_002_CH_12",
+        "source_id": "SRC_002",
+        "grade": 3,
+        "subject": "Science",
+        "topic": "Plants and Animals",
+        "text": "0. (MCQ) Which animal lives in water?\nA. Tiger\nB. Fish\nC. Elephant\nD. Dog\nAnswer: B. Fish",
+        "page_num": 2,
+        "sequence": 12
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "SRC_003",
+      "filename": "peblo_grade4_english_grammar.pdf",
+      "grade": 4,
+      "subject": "English",
+      "topic": "Grammar and Vocabulary",
+      "page_count": 2
+    },
+    "chunks": [
+      {
+        "id": "SRC_003_CH_01",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "Peblo Sample Content Grade 4 English\nTopic: Grammar and Vocabulary\nA noun is the name of a person, place, animal, or thing. For example, 'dog', 'school', and\n'London' are all nouns.\nAn adjective is a word that describes a noun. Words like 'quick', 'happy', and 'cold' are\nadjectives.\nA verb is a word that describes an action or state. Words like 'run', 'jump', 'go', and 'fly' are\nverbs. Verbs describe actions.\nPlural nouns refer to more than one person, place, or thing. The plural of 'child' is 'children'.\nMost nouns add -s or -es to become plural.\nSubject-verb agreement: A singular subject takes a singular verb. For example, \"She goes to\nschool every day.\" The verb 'goes' agrees with the singular subject 'she'.\nSynonyms are words that have similar meanings. For example, 'happy' and 'joyful' are\nsynonyms. Antonyms are words with opposite meanings. The opposite of 'hot' is 'cold'.",
+        "page_num": 1,
+        "sequence": 1
+      },
+      {
+        "id": "SRC_003_CH_02",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "1. (MCQ) Choose the correct plural of 'child'.\nA. Childs\nB. Children\nC. Childes\nD. Child\nAnswer: B. Children",
+        "page_num": 1,
+        "sequence": 2
+      },
+      {
+        "id": "SRC_003_CH_03",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "2. (True/False) A noun is the name of a person, place, animal, or thing.\nAnswer: True",
+        "page_num": 1,
+        "sequence": 3
+      },
+      {
+        "id": "SRC_003_CH_04",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "3. (Fill) Fill in the blank: She ____ to school every day.\nAnswer: goes",
+        "page_num": 1,
+        "sequence": 4
+      },
+      {
+        "id": "SRC_003_CH_05",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "4. (MCQ) Which word is an adjective?\nA. Quick\nB. Run",
+        "page_num": 1,
+        "sequence": 5
+      },
+      {
+        "id": "SRC_003_CH_06",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "C. Jump\nD. Play\nAnswer: A. Quick",
+        "page_num": 2,
+        "sequence": 6
+      },
+      {
+        "id": "SRC_003_CH_07",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "5. (Fill) Fill in the blank: The opposite of 'hot' is ____.\nAnswer: cold",
+        "page_num": 2,
+        "sequence": 7
+      },
+      {
+        "id": "SRC_003_CH_08",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "6. (True/False) Verbs describe actions.\nAnswer: True",
+        "page_num": 2,
+        "sequence": 8
+      },
+      {
+        "id": "SRC_003_CH_09",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "7. (MCQ) Which sentence is correct?\nA. She go to school\nB. She goes to school\nC. She going school\nD. She gone school\nAnswer: B. She goes to school",
+        "page_num": 2,
+        "sequence": 9
+      },
+      {
+        "id": "SRC_003_CH_10",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "8. (Fill) Fill in the blank: Birds can ____ in the sky.\nAnswer: fly",
+        "page_num": 2,
+        "sequence": 10
+      },
+      {
+        "id": "SRC_003_CH_11",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "9. (MCQ) Which word is a synonym of 'happy'?\nA. Sad\nB. Joyful\nC. Angry\nD. Tired\nAnswer: B. Joyful",
+        "page_num": 2,
+        "sequence": 11
+      },
+      {
+        "id": "SRC_003_CH_12",
+        "source_id": "SRC_003",
+        "grade": 4,
+        "subject": "English",
+        "topic": "Grammar and Vocabulary",
+        "text": "0. (True/False) An adjective describes a noun.\nAnswer: True",
+        "page_num": 2,
+        "sequence": 12
+      }
+    ]
+  }
+]

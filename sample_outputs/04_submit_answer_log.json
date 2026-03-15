@@ -1,0 +1,62 @@
+[
+  {
+    "student_id": "S001",
+    "question_id": "Q_01_001",
+    "selected_answer": "B",
+    "correct_answer": "B",
+    "is_correct": true,
+    "adaptive": {
+      "previous_difficulty": "easy",
+      "current_difficulty": "easy",
+      "changed": false
+    }
+  },
+  {
+    "student_id": "S001",
+    "question_id": "Q_01_002",
+    "selected_answer": "True",
+    "correct_answer": "True",
+    "is_correct": true,
+    "adaptive": {
+      "previous_difficulty": "easy",
+      "current_difficulty": "easy",
+      "changed": false
+    }
+  },
+  {
+    "student_id": "S001",
+    "question_id": "Q_01_003",
+    "selected_answer": "9",
+    "correct_answer": "9",
+    "is_correct": true,
+    "adaptive": {
+      "previous_difficulty": "easy",
+      "current_difficulty": "medium",
+      "changed": true
+    }
+  },
+  {
+    "student_id": "S001",
+    "question_id": "Q_02_004",
+    "selected_answer": "B",
+    "correct_answer": "B",
+    "is_correct": true,
+    "adaptive": {
+      "previous_difficulty": "medium",
+      "current_difficulty": "hard",
+      "changed": true
+    }
+  },
+  {
+    "student_id": "S001",
+    "question_id": "Q_02_005",
+    "selected_answer": "False",
+    "correct_answer": "True",
+    "is_correct": false,
+    "adaptive": {
+      "previous_difficulty": "hard",
+      "current_difficulty": "hard",
+      "changed": false
+    }
+  }
+]

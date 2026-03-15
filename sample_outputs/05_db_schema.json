@@ -1,0 +1,264 @@
+{
+  "source_documents": [
+    {
+      "col": "id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": true
+    },
+    {
+      "col": "filename",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "grade",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "subject",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "topic",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "page_count",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "ingested_at",
+      "type": "DATETIME",
+      "nullable": true,
+      "pk": false
+    }
+  ],
+  "student_profiles": [
+    {
+      "col": "id",
+      "type": "INTEGER",
+      "nullable": false,
+      "pk": true
+    },
+    {
+      "col": "student_id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "subject",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "topic",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "difficulty",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "correct_streak",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "total_answered",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "total_correct",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "updated_at",
+      "type": "DATETIME",
+      "nullable": true,
+      "pk": false
+    }
+  ],
+  "content_chunks": [
+    {
+      "col": "id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": true
+    },
+    {
+      "col": "source_id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "grade",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "subject",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "topic",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "text",
+      "type": "TEXT",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "page_num",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "sequence",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    }
+  ],
+  "quiz_questions": [
+    {
+      "col": "id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": true
+    },
+    {
+      "col": "source_id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "source_chunk_id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "question",
+      "type": "TEXT",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "question_type",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "options",
+      "type": "JSON",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "answer",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "difficulty",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "grade",
+      "type": "INTEGER",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "subject",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "topic",
+      "type": "VARCHAR",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "generated_at",
+      "type": "DATETIME",
+      "nullable": true,
+      "pk": false
+    }
+  ],
+  "student_answers": [
+    {
+      "col": "id",
+      "type": "INTEGER",
+      "nullable": false,
+      "pk": true
+    },
+    {
+      "col": "student_id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "question_id",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "selected_answer",
+      "type": "VARCHAR",
+      "nullable": false,
+      "pk": false
+    },
+    {
+      "col": "is_correct",
+      "type": "BOOLEAN",
+      "nullable": true,
+      "pk": false
+    },
+    {
+      "col": "submitted_at",
+      "type": "DATETIME",
+      "nullable": true,
+      "pk": false
+    }
+  ]
+}

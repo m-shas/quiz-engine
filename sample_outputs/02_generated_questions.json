@@ -1,0 +1,125 @@
+[
+  {
+    "id": "Q_01_001",
+    "question": "How many sides does a triangle have?",
+    "type": "MCQ",
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 4",
+      "D. 5"
+    ],
+    "answer": "B",
+    "difficulty": "easy",
+    "grade": 1,
+    "subject": "Mathematics",
+    "topic": "Numbers, Counting and Shapes",
+    "source_chunk_id": "SRC_001_CH_01"
+  },
+  {
+    "id": "Q_01_002",
+    "question": "A square has four equal sides.",
+    "type": "TrueFalse",
+    "options": null,
+    "answer": "True",
+    "difficulty": "easy",
+    "grade": 1,
+    "subject": "Mathematics",
+    "topic": "Numbers, Counting and Shapes",
+    "source_chunk_id": "SRC_001_CH_01"
+  },
+  {
+    "id": "Q_01_003",
+    "question": "7 + 2 = ____.",
+    "type": "FillBlank",
+    "options": null,
+    "answer": "9",
+    "difficulty": "easy",
+    "grade": 1,
+    "subject": "Mathematics",
+    "topic": "Numbers, Counting and Shapes",
+    "source_chunk_id": "SRC_001_CH_01"
+  },
+  {
+    "id": "Q_02_004",
+    "question": "Which part of a plant makes food?",
+    "type": "MCQ",
+    "options": [
+      "A. Root",
+      "B. Leaf",
+      "C. Stem",
+      "D. Flower"
+    ],
+    "answer": "B",
+    "difficulty": "medium",
+    "grade": 3,
+    "subject": "Science",
+    "topic": "Plants and Animals",
+    "source_chunk_id": "SRC_002_CH_01"
+  },
+  {
+    "id": "Q_02_005",
+    "question": "Plants need sunlight to grow.",
+    "type": "TrueFalse",
+    "options": null,
+    "answer": "True",
+    "difficulty": "easy",
+    "grade": 3,
+    "subject": "Science",
+    "topic": "Plants and Animals",
+    "source_chunk_id": "SRC_002_CH_01"
+  },
+  {
+    "id": "Q_02_006",
+    "question": "Animals that eat only plants are called ____.",
+    "type": "FillBlank",
+    "options": null,
+    "answer": "Herbivores",
+    "difficulty": "medium",
+    "grade": 3,
+    "subject": "Science",
+    "topic": "Plants and Animals",
+    "source_chunk_id": "SRC_002_CH_01"
+  },
+  {
+    "id": "Q_03_007",
+    "question": "Choose the correct plural of 'child'.",
+    "type": "MCQ",
+    "options": [
+      "A. Childs",
+      "B. Children",
+      "C. Childes",
+      "D. Child"
+    ],
+    "answer": "B",
+    "difficulty": "easy",
+    "grade": 4,
+    "subject": "English",
+    "topic": "Grammar and Vocabulary",
+    "source_chunk_id": "SRC_003_CH_01"
+  },
+  {
+    "id": "Q_03_008",
+    "question": "Verbs describe actions.",
+    "type": "TrueFalse",
+    "options": null,
+    "answer": "True",
+    "difficulty": "easy",
+    "grade": 4,
+    "subject": "English",
+    "topic": "Grammar and Vocabulary",
+    "source_chunk_id": "SRC_003_CH_01"
+  },
+  {
+    "id": "Q_03_009",
+    "question": "The opposite of 'hot' is ____.",
+    "type": "FillBlank",
+    "options": null,
+    "answer": "cold",
+    "difficulty": "medium",
+    "grade": 4,
+    "subject": "English",
+    "topic": "Grammar and Vocabulary",
+    "source_chunk_id": "SRC_003_CH_01"
+  }
+]

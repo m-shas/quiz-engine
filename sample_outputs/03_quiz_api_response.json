@@ -1,0 +1,53 @@
+{
+  "count": 3,
+  "filters": {
+    "topic": "shapes",
+    "difficulty": "easy",
+    "subject": null,
+    "grade": null,
+    "type": null
+  },
+  "questions": [
+    {
+      "id": "Q_01_001",
+      "question": "How many sides does a triangle have?",
+      "type": "MCQ",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5"
+      ],
+      "answer": "B",
+      "difficulty": "easy",
+      "grade": 1,
+      "subject": "Mathematics",
+      "topic": "Numbers, Counting and Shapes",
+      "source_chunk_id": "SRC_001_CH_01"
+    },
+    {
+      "id": "Q_01_002",
+      "question": "A square has four equal sides.",
+      "type": "TrueFalse",
+      "options": null,
+      "answer": "True",
+      "difficulty": "easy",
+      "grade": 1,
+      "subject": "Mathematics",
+      "topic": "Numbers, Counting and Shapes",
+      "source_chunk_id": "SRC_001_CH_02"
+    },
+    {
+      "id": "Q_01_003",
+      "question": "7 + 2 = ____.",
+      "type": "FillBlank",
+      "options": null,
+      "answer": "9",
+      "difficulty": "easy",
+      "grade": 1,
+      "subject": "Mathematics",
+      "topic": "Numbers, Counting and Shapes",
+      "source_chunk_id": "SRC_001_CH_03"
+    }
+  ]
+}
